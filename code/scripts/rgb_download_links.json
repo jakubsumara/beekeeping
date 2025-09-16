@@ -1,0 +1,327 @@
+[
+  {
+    "date": "2021-02-15",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210215T093029_20210215T093032_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/24d336aa73c51cedc9d8263ff16c0b40-af36c8c306eb24365ff55e0c7806c827:getPixels"
+  },
+  {
+    "date": "2021-02-18",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210218T094029_20210218T094028_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/3880e21cd59970d97bcc63a4789b1802-d272329c81b4b0c19013442a7297f85b:getPixels"
+  },
+  {
+    "date": "2021-02-23",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210223T094031_20210223T094345_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/3bd5833da01bc621577babc2595c2238-238bd6f69fb771ab372a8cd61c0045b7:getPixels"
+  },
+  {
+    "date": "2021-02-25",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210225T093029_20210225T093032_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/d470109a6aa7078525b188c15dff6ebd-ef1b65a34871af87117c62a1e7c1464a:getPixels"
+  },
+  {
+    "date": "2021-02-28",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210228T094029_20210228T094427_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/2bd32c1169092bc98f84e99c64e2ed33-7da36d0814e59bc6d731bf2b98648815:getPixels"
+  },
+  {
+    "date": "2021-03-02",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210302T093031_20210302T093342_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/f8a80b900ec419423dda187b00743237-114f7a66bc4027055e3045fe7e9b385d:getPixels"
+  },
+  {
+    "date": "2021-03-10",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210310T094029_20210310T094030_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/607dc2320113d782a5a2967254ea5d8a-3e800ea20e52839c487ded41cf35b556:getPixels"
+  },
+  {
+    "date": "2021-03-22",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210322T093031_20210322T093232_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/be52c33c264acadca554ae8f116c7c04-edb94297baf4a9ca38d481a74150c3e5:getPixels"
+  },
+  {
+    "date": "2021-03-27",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210327T093039_20210327T093033_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/23137adf71952a92447dfcc58dbf2fde-90d05046ca02432f4c1cd64ef5b09ccd:getPixels"
+  },
+  {
+    "date": "2021-04-01",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210401T093031_20210401T093339_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/0a22d451cda7bbaab5c75e8b97b99642-195bd3fefa4f0749fc501bc5119cc73e:getPixels"
+  },
+  {
+    "date": "2021-04-09",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210409T094029_20210409T094027_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/ad0db3f85947f50736130214158f9a88-28ae228bf1ec43b21e7b0366bbc045a9:getPixels"
+  },
+  {
+    "date": "2021-04-11",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210411T093031_20210411T093337_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/98eeb33b1891402368c2b01645996e6a-26d1ec121ba3f0f27d92817170971e87:getPixels"
+  },
+  {
+    "date": "2021-04-14",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210414T094031_20210414T094340_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/9eec70b2706a6454cc3d916496028ccf-5592f229d0ff9dc859a6b11afcd7e85f:getPixels"
+  },
+  {
+    "date": "2021-04-19",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210419T094029_20210419T094025_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/dadb1fb01edf10a93bf43cc1ccc6a5f1-d68b94aceb695506553e5462be9f459c:getPixels"
+  },
+  {
+    "date": "2021-04-21",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210421T093031_20210421T093029_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/f00c2936857d429c6d89f736dd1a8a73-79f2f4450f4a1df3fb5b84d41b559660:getPixels"
+  },
+  {
+    "date": "2021-04-24",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210424T094031_20210424T094342_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/2bba3a73122159920c8c68abeb7de7c7-9d1d48d8d9d3d66c18ae71a0f553f760:getPixels"
+  },
+  {
+    "date": "2021-04-26",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210426T093029_20210426T093029_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/4674cbacd9e65db3073ed5a3992e4a82-e7596b80d06c0e21054ca7de431b9a69:getPixels"
+  },
+  {
+    "date": "2021-04-29",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210429T094029_20210429T094026_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/07292c885db778563d73f7b4a4699210-efc4942c680c9d174f9ea62f457c66c9:getPixels"
+  },
+  {
+    "date": "2021-05-04",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210504T094031_20210504T094344_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/46f54ef373d3df03aa088a1846e704eb-611023961e96f4ea0c186a522e4aab34:getPixels"
+  },
+  {
+    "date": "2021-05-06",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210506T093029_20210506T093031_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/1cff3ee5be2cf7e6763ba9c7372308c7-0c7be36bb9049257ec4e3dfb10186472:getPixels"
+  },
+  {
+    "date": "2021-05-09",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210509T094029_20210509T094028_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/ac086e0df05358314c3130644b00cb45-5a67ff81c7fc61f33b9c403b03e11d94:getPixels"
+  },
+  {
+    "date": "2021-05-11",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210511T093031_20210511T093341_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/7b7f9e7b435b0e4c59e2d0c0cc4aae10-9ef841d581576faaf4271d5d551a0b86:getPixels"
+  },
+  {
+    "date": "2021-05-21",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210521T093031_20210521T093342_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/8e852f2994e972cf729928deb8d81f89-02dce01e172a6dcc8bdf3c04a709b362:getPixels"
+  },
+  {
+    "date": "2021-05-24",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210524T094031_20210524T094346_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/4ec4dad93c7ef1f1f67008b04e2f491f-c15688045ce6dd77ea1154bc560db519:getPixels"
+  },
+  {
+    "date": "2021-05-26",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210526T093039_20210526T093034_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/c963f7b1e9bb2d79390af0a68c9f8d48-223f6ab92e9543777ac5b1e8f6e278df:getPixels"
+  },
+  {
+    "date": "2021-05-31",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210531T093041_20210531T093343_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/8509f657d0331da4200d235e23a7f638-28d49802cd8a6f576aaf48017fc12696:getPixels"
+  },
+  {
+    "date": "2021-06-03",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210603T094031_20210603T094347_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/f6ffa6b20177a6b2d67fcad0e71c2adf-0c529742c4627182c9d64e4c732c47a5:getPixels"
+  },
+  {
+    "date": "2021-06-08",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210608T094029_20210608T094032_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/285275beea99cd8c4e3cbe926788a544-e8b3b38bf05d914d19f6c0ec330bf71d:getPixels"
+  },
+  {
+    "date": "2021-06-10",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210610T093041_20210610T093343_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/37d2250b7d9b3d357ac73b85e856769f-379d14869bf7536459c458eaa7917dcb:getPixels"
+  },
+  {
+    "date": "2021-06-15",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210615T093039_20210615T093035_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/1e36c2f372fd1f6f00e4fa137b2c3d1b-cea5ad2757a075ed847b292f01ec4d28:getPixels"
+  },
+  {
+    "date": "2021-06-18",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210618T094029_20210618T094031_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/b9b3a19e4ca4f698baca2f9099d0a2e7-d8dfa1a6770d3b1b38ae341511f1ca98:getPixels"
+  },
+  {
+    "date": "2021-06-20",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210620T093041_20210620T093343_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/4a58f99683022f485415fc961aa4c318-0b95cf1d6a1076930b588e09c8b73921:getPixels"
+  },
+  {
+    "date": "2021-06-23",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210623T094031_20210623T094347_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/b44328366853665e63c21c3eaa81284f-c8688f1b0c872512d326f126d87a6592:getPixels"
+  },
+  {
+    "date": "2021-06-28",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210628T094029_20210628T094031_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/b4d50a350de79ac67dc18b550cbca754-60ad68371d2f5564621e6214b5334a22:getPixels"
+  },
+  {
+    "date": "2021-06-30",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210630T093041_20210630T093134_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/e68e9a78db8e8d6d40cd1a3ae98c191b-eb3658cc1399437de7c72b005a09482e:getPixels"
+  },
+  {
+    "date": "2021-07-08",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210708T094029_20210708T094032_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/e739d8ebf0e55d1d87a31090127c595f-db79db9d4712677aff80b06445653782:getPixels"
+  },
+  {
+    "date": "2021-07-10",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210710T093041_20210710T093345_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/8923e2c16a92fc5360bf6f648c606a45-f11c2494f731eb4eeaa431732afc13df:getPixels"
+  },
+  {
+    "date": "2021-07-13",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210713T094031_20210713T094349_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/6ee3626be6370aab2eb5e13b07364e3e-a1deb2a8d0961c7ac3a89170f15a6541:getPixels"
+  },
+  {
+    "date": "2021-07-15",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210715T093039_20210715T093036_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/f87d23508f0c52beeaebdc6d69a18b86-f60a3f08e69fd97b04d42c362aeb822f:getPixels"
+  },
+  {
+    "date": "2021-07-18",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210718T094039_20210718T094033_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/9e8e4519a549322e2bf6ddf624c03641-7a66d4e30f125bb6dcd42bb5940dd0ad:getPixels"
+  },
+  {
+    "date": "2021-07-23",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210723T094031_20210723T094349_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/c88cf116a0aac54195823a35537e440f-c2d4adfe0789093fd1f1a49b8ac1cd84:getPixels"
+  },
+  {
+    "date": "2021-07-25",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210725T093039_20210725T093036_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/fafaa7ae5afe6d18eff41d8a40802235-978df2d11fae2d9b0930f0abb7dfdf61:getPixels"
+  },
+  {
+    "date": "2021-07-28",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210728T094029_20210728T094408_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/89e10106d0d730823682cabcc2f50626-3ecd9adeb20dc641bfbc3b491e5be539:getPixels"
+  },
+  {
+    "date": "2021-07-30",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210730T093041_20210730T093345_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/7e62c91dec7d591825bc5b8c96ba1df9-b068fad9be931340adac259d6ecd5f32:getPixels"
+  },
+  {
+    "date": "2021-08-07",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210807T094029_20210807T094032_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/b97b477ca57c5d9052d20824a19ddb13-5134a684f0529a8eee5367bcd27ba504:getPixels"
+  },
+  {
+    "date": "2021-08-09",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210809T093041_20210809T093037_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/8ce9b068246c95b4ee25f698113378bb-e7a8ed55dc5a87e2df43bcc224adbdb8:getPixels"
+  },
+  {
+    "date": "2021-08-12",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210812T094031_20210812T094348_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/cb211b95f83ccf8c9dbdd473a249ad0c-8247fdfcf2180c500273409acf0e5e8a:getPixels"
+  },
+  {
+    "date": "2021-08-14",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210814T093039_20210814T093034_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/8b6f99f990de9218fecd66be35b89c3c-4dfd8e24885982e30eba4ea9bd56e948:getPixels"
+  },
+  {
+    "date": "2021-08-19",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210819T093041_20210819T093344_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/46295db385553c48bc5fd64a515cd76c-f4a0043cc7c8bcfcdb3ccddae5d48195:getPixels"
+  },
+  {
+    "date": "2021-08-22",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210822T094031_20210822T094348_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/f13646ac85e50327cd1ee7ca92654b35-f6fa67e6325367c5a7c0db91b8c88709:getPixels"
+  },
+  {
+    "date": "2021-09-01",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210901T094031_20210901T094347_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/2fecd815b183d0e7e7afebcb15de74c0-606765a79e72b52d68d6307a00c95102:getPixels"
+  },
+  {
+    "date": "2021-09-03",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210903T093029_20210903T093030_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/e9bcce761ec1a73bac09c7a0193cd954-4645267a614d4558d07356ea4fc3c6d5:getPixels"
+  },
+  {
+    "date": "2021-09-06",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210906T094029_20210906T094027_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/7426be4c9c9913e99f034899536bec47-52aa71b54e36e3192ffc103eeea69b98:getPixels"
+  },
+  {
+    "date": "2021-09-08",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210908T093031_20210908T093342_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/f9376fb060bf7d476a215e2c1eb87c84-c7ce1c5079b5ea9ad7865846016be03a:getPixels"
+  },
+  {
+    "date": "2021-09-11",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210911T094031_20210911T094346_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/2ca2248875cd5558efd8b607fbf6f50b-118729112ceaba7ed4cdf3cf8bd9cb4e:getPixels"
+  },
+  {
+    "date": "2021-09-26",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210926T094029_20210926T094525_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/a45a39db0522ed468303b7021de9ace7-943fc315f55a351c5c5111a5c7b29c96:getPixels"
+  },
+  {
+    "date": "2021-09-28",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210928T093041_20210928T093346_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/625821216e64589751917ba40533ee40-4f8cf082c4989cca156c27adbfdf0529:getPixels"
+  },
+  {
+    "date": "2021-10-01",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211001T094041_20211001T094350_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/964253434af25d30a8baf55adc0f0923-f17f9904690799404efe95ddfdd7fb49:getPixels"
+  },
+  {
+    "date": "2021-10-03",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211003T093039_20211003T093313_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/3776d62a463f4299a23be0963b047b5f-56eff4fa1e3c448f2298ce0b6a5409be:getPixels"
+  },
+  {
+    "date": "2021-10-06",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211006T094029_20211006T094031_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/1184dc2ef2ce3bbfff476aa40a3cec92-4938f777df2a9d1eec43a3f33ccac4f9:getPixels"
+  },
+  {
+    "date": "2021-10-08",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211008T093041_20211008T093347_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/79351fd109077336e8047882ef955906-6d8b6eca94e2b8f8b759b3078b9dcce2:getPixels"
+  },
+  {
+    "date": "2021-10-11",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211011T094041_20211011T094351_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/1abc1b283249494993300ed220038b11-f354bacae12afa8f37599b8ce5f20e21:getPixels"
+  },
+  {
+    "date": "2021-10-18",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211018T093041_20211018T093347_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/f6c2838cd7930d90da0e5084fe4ecdc8-687a2b52fd414344eef5053f71dd126e:getPixels"
+  },
+  {
+    "date": "2021-10-21",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211021T094041_20211021T094351_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/bd2e17531794d52aa915542965318822-38fcda170dcb2ef61eb3937654fb4580:getPixels"
+  },
+  {
+    "date": "2021-10-23",
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211023T093039_20211023T093035_T34UFB",
+    "rgb_download_url": "https://earthengine.googleapis.com/v1/projects/ee-jsumara/thumbnails/60cdf865957810048189bcc7b62a7245-5de0c792dcd1219d36a9059af3c60590:getPixels"
+  }
+]

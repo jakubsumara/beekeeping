@@ -1,0 +1,140 @@
+[
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210310T094029_20210310T094030_T34UFB",
+    "date": "2021-03-10",
+    "cloud": 51.805944,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210327T093039_20210327T093033_T34UFB",
+    "date": "2021-03-27",
+    "cloud": 2.531342,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210411T093031_20210411T093337_T34UFB",
+    "date": "2021-04-11",
+    "cloud": 4.569422,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210424T094031_20210424T094342_T34UFB",
+    "date": "2021-04-24",
+    "cloud": 48.728061,
+    "cloud_cover_in_buffer": 0.04
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210506T093029_20210506T093031_T34UFB",
+    "date": "2021-05-06",
+    "cloud": 11.81934,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210511T093031_20210511T093341_T34UFB",
+    "date": "2021-05-11",
+    "cloud": 0.049194,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210615T093039_20210615T093035_T34UFB",
+    "date": "2021-06-15",
+    "cloud": 28.475984,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210620T093041_20210620T093343_T34UFB",
+    "date": "2021-06-20",
+    "cloud": 41.707925,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210623T094031_20210623T094347_T34UFB",
+    "date": "2021-06-23",
+    "cloud": 43.21491,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210630T093041_20210630T093134_T34UFB",
+    "date": "2021-06-30",
+    "cloud": 21.634998,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210708T094029_20210708T094032_T34UFB",
+    "date": "2021-07-08",
+    "cloud": 0.444454,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210713T094031_20210713T094349_T34UFB",
+    "date": "2021-07-13",
+    "cloud": 8.452966,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210728T094029_20210728T094408_T34UFB",
+    "date": "2021-07-28",
+    "cloud": 11.772713,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210807T094029_20210807T094032_T34UFB",
+    "date": "2021-08-07",
+    "cloud": 0.818785,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210812T094031_20210812T094348_T34UFB",
+    "date": "2021-08-12",
+    "cloud": 6.219802,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210814T093039_20210814T093034_T34UFB",
+    "date": "2021-08-14",
+    "cloud": 22.541147,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210903T093029_20210903T093030_T34UFB",
+    "date": "2021-09-03",
+    "cloud": 2.54194,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210906T094029_20210906T094027_T34UFB",
+    "date": "2021-09-06",
+    "cloud": 25.655491,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210908T093031_20210908T093342_T34UFB",
+    "date": "2021-09-08",
+    "cloud": 16.305034,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20210911T094031_20210911T094346_T34UFB",
+    "date": "2021-09-11",
+    "cloud": 27.623673,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211003T093039_20211003T093313_T34UFB",
+    "date": "2021-10-03",
+    "cloud": 29.659328,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211008T093041_20211008T093347_T34UFB",
+    "date": "2021-10-08",
+    "cloud": 0.027342,
+    "cloud_cover_in_buffer": 0.0
+  },
+  {
+    "id": "COPERNICUS/S2_SR_HARMONIZED/20211021T094041_20211021T094351_T34UFB",
+    "date": "2021-10-21",
+    "cloud": 26.247147,
+    "cloud_cover_in_buffer": 0.0
+  }
+]
